@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!--
+  SPDX-FileCopyrightText: LibrePods Contributors
+  SPDX-FileCopyrightText: TheParasiteProject
+  SPDX-License-Identifier: GPL-3.0-or-later
+  License-Filename: LICENSE
+--><resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Settings title -->
+    <string name="settings_title">Cài đặt khác</string>
+
+    <!-- More settings title -->
+    <string name="more_settings_title">@string/settings_title</string>
+    <string name="more_settings_subtitle">Âm lượng tương đối, phát hiện đeo tai và hơn thế nữa</string>
+  
+    <!-- Automatic ear detection -->
+    <string name="automatic_ear_detection_title">Tự động phát hiện đeo tai</string>
+
+    <!-- Personalized volume -->
+    <string name="personalized_volume_title">Âm lượng cá nhân hóa</string>
+    <string name="personalized_volume_summary">Tự điều chỉnh âm lượng phương tiện theo môi trường xung quanh.</string>
+
+    <!-- Conversational awareness -->
+    <string name="conversational_awareness_title">Nhận biết hội thoại</string>
+    <string name="conversational_awareness_summary">Giảm âm lượng phương tiện và tiếng ồn nền khi bạn nói.</string>
+    <string name="relative_conversational_awareness_volume_title">Âm lượng tương đối</string>
+    <string name="relative_conversational_awareness_volume_summary">Giảm theo phần trăm âm lượng hiện tại thay vì mức tối đa.</string>
+    <string name="conversational_awareness_pause_music_title">Tạm dừng phương tiện</string>
+    <string name="conversational_awareness_pause_music_summary">Tạm dừng phát nhạc khi bạn nói.</string>
+
+    <!-- Head gesture -->
+    <string name="head_gestures_title">Cử chỉ đầu</string>
+    <string name="head_gestures_summary">Gật đầu để nghe máy hoặc lắc đầu để từ chối cuộc gọi.</string>
+
+    <!-- Advanced -->
+    <string name="use_alternate_head_tracking_packets_title">Gói theo dõi đầu thay thế</string>
+    <string name="use_alternate_head_tracking_packets_summary">Gửi dữ liệu khác tới AirPods khi bật/tắt theo dõi đầu. Bật tùy chọn này nếu theo dõi đầu không hoạt động.</string>
+
+    <!-- Disconnect when not wearing -->
+    <string name="disconnect_when_not_wearing_title">Ngắt kết nối khi không đeo</string>
+
+    <!-- Low latency audio -->
+    <string name="low_latency_audio_title">Âm thanh độ trễ thấp</string>
+    <string name="low_latency_audio_summary">Giảm độ trễ âm thanh.\nCần kết nối lại AirPods sau khi bật. Có thể tốn pin hơn.</string>
+    <string name="low_latency_audio_slice_subtitle">Cần kết nối lại AirPods.</string>
+
+    <!-- Head gesture -->
+    <string name="head_gesture_call_answered_toast">Đã nhận cuộc gọi bằng cử chỉ đầu</string>
+    <string name="head_gesture_call_rejected_toast">Đã từ chối cuộc gọi bằng cử chỉ đầu</string>
+
+</resources>
