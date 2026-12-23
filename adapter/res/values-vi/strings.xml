@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!--
+  SPDX-FileCopyrightText: TheParasiteProject
+  SPDX-License-Identifier: GPL-3.0-or-later
+  License-Filename: LICENSE
+--><resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Settings title -->
+    <string name="settings_title">Cài đặt khác</string>
+
+    <!-- More settings title -->
+    <string name="more_settings_title">@string/settings_title</string>
+    <string name="more_settings_subtitle">Âm lượng tương đối, phát hiện đeo tai và hơn thế nữa</string>
+  
+</resources>
